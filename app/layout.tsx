@@ -3,6 +3,7 @@ import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
 import FloatingContact from "../components/FloatingContact";
+import { SITE_URL } from "@/lib/site";
 const inter = Inter({
   subsets: ["latin", "latin-ext"],
   variable: "--font-inter",
@@ -15,6 +16,10 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: "/",
+  },
   title: "Winiarski - Montaż Okien i Drzwi Radom",
   description: "Nowoczesny, szczelny i bezpieczny montaż stolarki otworowej dla Twojego domu na lata. Profesjonalna ekipa montażowa w Radomiu i okolicach.",
   keywords: ["montaż okien", "montaż drzwi", "wymiana okien", "wymiana drzwi", "szczelny montaż", "Radom", "stolarka otworowa", "okna Radom", "drzwi Radom", "ciepły montaż"],
@@ -35,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "pl_PL",
-    url: "https://winiarski-drzwi-okna.pl",
+    url: SITE_URL,
     title: "Winiarski - Montaż Okien i Drzwi Radom",
     description: "Nowoczesny, szczelny i bezpieczny montaż stolarki otworowej dla Twojego domu na lata. Profesjonalna ekipa montażowa w Radomiu i okolicach.",
     siteName: "Winiarski Drzwi Okna",
