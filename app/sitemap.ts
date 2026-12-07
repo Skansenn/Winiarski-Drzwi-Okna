@@ -9,5 +9,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    {
+      url: `${SITE_URL}/polityka-prywatnosci`,
+      lastModified: new Date("2026-12-07"),
+      changeFrequency: "yearly",
+      priority: 0.2,
+    },
   ];
 }

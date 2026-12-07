@@ -53,7 +53,7 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-[#222] flex flex-col md:flex-row justify-between items-center text-xs">
            <p className="text-slate-600">© {new Date().getFullYear()} Winiarski Okna i Drzwi. Wszelkie prawa zastrzeżone.</p>
            <div className="flex space-x-6 mt-4 md:mt-0">
-             <Link href="/polityka" className="text-slate-600 hover:text-white transition-colors">Polityka prywatności</Link>
+             <Link href="/polityka-prywatnosci" className="text-slate-600 hover:text-white transition-colors">Polityka prywatności</Link>
              <Link href="/regulamin" className="text-slate-600 hover:text-white transition-colors">Regulamin</Link>
            </div>
         </div>

@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 604800 },
   async redirects() {
     return [
+      // Stary link ze stopki
+      { source: "/polityka", destination: "/polityka-prywatnosci", permanent: true },
       {
         // Produkcyjny adres Vercela nie powinien konkurować z domeną w Google.
         source: "/:path*",

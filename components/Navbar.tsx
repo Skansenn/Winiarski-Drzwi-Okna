@@ -5,7 +5,7 @@ export default function Navbar() {
   return (
     <>
       <div className="bg-primary text-white text-sm font-semibold text-center py-2.5 px-4 z-50 relative">
-        <Link href="#promocja" className="hover:underline flex items-center justify-center gap-2 flex-wrap">
+        <Link href="/#promocja" className="hover:underline flex items-center justify-center gap-2 flex-wrap">
           <span>PROMOCJA: Solidne drzwi z montażem w Radomiu i okolicach za 2200 zł.</span>
           <span className="underline ml-1">Umów darmowy pomiar &rarr;</span>
         </Link>
@@ -19,19 +19,19 @@ export default function Navbar() {
               </Link>
             </div>
             <nav className="hidden md:flex space-x-8">
-              <Link href="#oferta" className="text-slate-300 hover:text-white transition-colors font-medium">
+              <Link href="/#oferta" className="text-slate-300 hover:text-white transition-colors font-medium">
                 Oferta i Usługi
               </Link>
-              <Link href="#promocja" className="text-primary hover:text-primary-hover transition-colors font-semibold flex items-center gap-2">
+              <Link href="/#promocja" className="text-primary hover:text-primary-hover transition-colors font-semibold flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
                 Promocja!
               </Link>
-              <Link href="#faq" className="text-slate-300 hover:text-white transition-colors font-medium">
+              <Link href="/#faq" className="text-slate-300 hover:text-white transition-colors font-medium">
                 FAQ
               </Link>
             </nav>
             <div className="hidden md:flex items-center">
-               <Link href="#kontakt" className="text-sm font-semibold text-white bg-primary hover:bg-primary-hover px-6 py-2.5 rounded-lg transition-colors shadow-[0_0_15px_rgba(220,38,38,0.2)]">
+               <Link href="/#kontakt" className="text-sm font-semibold text-white bg-primary hover:bg-primary-hover px-6 py-2.5 rounded-lg transition-colors shadow-[0_0_15px_rgba(220,38,38,0.2)]">
                  Darmowy pomiar
                </Link>
             </div>
