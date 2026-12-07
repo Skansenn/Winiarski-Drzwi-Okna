@@ -6,6 +6,11 @@ export const SITE_URL = "https://www.winiarskidrzwiokna.pl";
 export const FIRMA = {
   nazwa: "Winiarski Drzwi Okna",
   wlasciciel: "Andrzej Winiarski",
+  // Dane z CEIDG (wpis aktywny, sprawdzone 2026-12-07)
+  pelnaNazwa: "„MAT-BUD” Andrzej Winiarski",
+  adresRejestrowy: "Majdów 40, 26-500 Szydłowiec",
+  nip: "7991875245",
+  regon: "140685021",
   telefon: "+48604257107",
   email: "oknadrzwi.winiarski@op.pl",
   facebook: "https://www.facebook.com/profile.php?id=61575779140347",

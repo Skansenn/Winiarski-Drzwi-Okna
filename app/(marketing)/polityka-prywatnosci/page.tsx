@@ -36,8 +36,9 @@ export default function PolitykaPrywatnosci() {
 
         <Sekcja tytul="1. Administrator danych">
           <p>
-            Administratorem Twoich danych osobowych jest {FIRMA.wlasciciel}, prowadzący działalność pod marką{" "}
-            {FIRMA.nazwa}.
+            Administratorem Twoich danych osobowych jest {FIRMA.wlasciciel}, prowadzący działalność gospodarczą pod
+            firmą {FIRMA.pelnaNazwa} (marka {FIRMA.nazwa}), {FIRMA.adresRejestrowy}, NIP {FIRMA.nip}, REGON{" "}
+            {FIRMA.regon}, wpisany do Centralnej Ewidencji i Informacji o Działalności Gospodarczej (CEIDG).
           </p>
           <p>
             W sprawach dotyczących danych osobowych możesz pisać na adres{" "}
