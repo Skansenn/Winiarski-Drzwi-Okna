@@ -65,7 +65,7 @@ export default function AboutOwner() {
                   alt="Andrzej Winiarski - Właściciel"
                   fill
                   className="object-cover object-top"
-                  sizes="(max-width: 768px) 100vw, 50vw"
+                  sizes="(max-width: 1024px) 100vw, 450px"
                 />
               </div>
             </div>

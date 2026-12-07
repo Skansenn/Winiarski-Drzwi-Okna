@@ -28,7 +28,7 @@ export default function Footer() {
                   <p className="text-xs text-slate-500">chętnie odpowiem na pytania</p>
                 </div>
                 <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0 order-first md:order-last shadow-[0_0_15px_rgba(220,38,38,0.2)]">
-                  <Image src="/glowa.jpg" alt="Andrzej Winiarski" fill className="object-cover object-top" />
+                  <Image src="/glowa.jpg" alt="Andrzej Winiarski" fill sizes="56px" className="object-cover object-top" />
                 </div>
              </div>
 

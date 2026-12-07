@@ -12,7 +12,9 @@ export default function Hero() {
           src="/hero.png"
           alt="Winiarski - Szybki i szczelny montaż okien oraz drzwi Radom"
           fill
-          priority
+          preload
+          fetchPriority="high"
+          sizes="100vw"
           className="z-0 opacity-40 grayscale object-cover object-center"
         />
         

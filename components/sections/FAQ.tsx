@@ -1,7 +1,6 @@
 import { ChevronDown } from 'lucide-react';
 
-export default function FAQ() {
-  const faqs = [
+export const faqs = [
     {
       q: "Ile kosztują drzwi z montażem?",
       a: "W naszej stałej promocji wybrane solidne modele drzwi wejściowych wraz z pełnym montażem kupisz za jedyne 2200 zł. W tej cenie otrzymujesz komplet: skrzydło, ościeżnicę, klamki, zamki oraz naszą pracę (demontaż starych drzwi i czysty montaż nowych). Cena jest ostateczna – nie dopłacasz za dojazd czy dodatkowe uszczelnienia."
@@ -22,8 +21,9 @@ export default function FAQ() {
       q: "Czym różni się ciepły montaż od zwykłego?",
       a: "Zwykły montaż opiera się głównie na piance montażowej. Ciepły montaż (warstwowy) polega na dodatkowym zabezpieczeniu tej pianki specjalnymi foliami i taśmami od wewnątrz i zewnątrz. Dzięki temu piana nie niszczeje pod wpływem wilgoci i słońca, nie powstają mostki termiczne, a Ty masz pewność, że wokół okien czy drzwi nigdy nie pojawi się grzyb i nie będzie uciekać ciepło."
     }
-  ];
+];
 
+export default function FAQ() {
   return (
     <section id="faq" className="bg-[#FAF8F4] py-24 md:py-32">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

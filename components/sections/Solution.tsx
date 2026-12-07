@@ -45,7 +45,7 @@ export default function Solution() {
                 <li key={i} className="flex items-start bg-white p-6 rounded-xl shadow-sm border border-slate-100">
                   <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mr-4 mt-0.5" />
                   <div>
-                    <h4 className="text-slate-800 font-semibold mb-1">{benefit.title}</h4>
+                    <h3 className="text-slate-800 font-semibold mb-1">{benefit.title}</h3>
                     <p className="text-slate-600 font-light text-sm">{benefit.desc}</p>
                   </div>
                 </li>

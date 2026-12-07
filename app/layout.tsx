@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: "Winiarski Drzwi Okna",
     images: [
       {
-        url: "/hero.png",
+        url: "/og.jpg",
         width: 1200,
         height: 630,
         alt: "Winiarski - Profesjonalny montaż okien i drzwi",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Winiarski - Montaż Okien i Drzwi Radom",
     description: "Nowoczesny, szczelny i bezpieczny montaż stolarki otworowej dla Twojego domu na lata.",
-    images: ["/hero.png"],
+    images: ["/og.jpg"],
     creator: "@winiarski_montaz",
   },
 };

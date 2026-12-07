@@ -29,13 +29,12 @@ export default function FadeIn({ children, delay = 0, direction = 'up', classNam
       }
     );
 
-    if (domRef.current) {
-      observer.observe(domRef.current);
+    const node = domRef.current;
+    if (node) {
+      observer.observe(node);
     }
 
-    return () => {
-      if (domRef.current) observer.unobserve(domRef.current);
-    };
+    return () => observer.disconnect();
   }, []);
 
   let transformClass = '';

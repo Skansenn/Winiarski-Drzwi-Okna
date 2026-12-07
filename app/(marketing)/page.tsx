@@ -9,10 +9,12 @@ import Gallery from "@/components/sections/Gallery";
 import AboutOwner from "@/components/sections/AboutOwner";
 import Contact from "@/components/sections/Contact";
 import FadeIn from "@/components/ui/FadeIn";
+import DaneStrukturalne from "@/components/DaneStrukturalne";
 
 export default function HomePage() {
   return (
     <main className="w-full overflow-hidden bg-background">
+      <DaneStrukturalne />
       <Hero />
       
       <FadeIn>
@@ -29,7 +31,7 @@ export default function HomePage() {
         <Solution />
       </FadeIn>
       
-      <div id="oferta">
+      <div>
         <FadeIn>
           <Features />
         </FadeIn>
@@ -38,7 +40,7 @@ export default function HomePage() {
         </FadeIn>
       </div>
       
-      <div id="faq">
+      <div>
         <FadeIn>
           <FAQ />
         </FadeIn>
