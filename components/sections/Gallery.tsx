@@ -1,15 +1,16 @@
 import Image from "next/image";
 
+// Opisy (alt) mówią Google i AI, co jest na zdjęciu – zamiast „Realizacja montażu 1, 2, 3…”
 const images = [
-  "/realizacje/20230831_174128.jpg",
-  "/realizacje/20240605_145248.jpg",
-  "/realizacje/20250306_125047.jpg",
-  "/realizacje/20250317_134347.jpg",
-  "/realizacje/20250317_151844.jpg",
-  "/realizacje/20250829_154230.jpg",
-  "/realizacje/20251205_111436.jpg",
-  "/realizacje/IMG_20251016_183448.jpg",
-  "/realizacje/IMG_20251016_183511.jpg",
+  { src: "/realizacje/20230831_174128.jpg", alt: "Zamontowane drzwi wejściowe do mieszkania w bloku w kolorze szarego drewna" },
+  { src: "/realizacje/20240605_145248.jpg", alt: "Drzwi do mieszkania w bloku w okleinie jasnego drewna ze wzorem w jodełkę i czarną ościeżnicą" },
+  { src: "/realizacje/20250306_125047.jpg", alt: "Drzwi wejściowe w kolorze ciemnego orzecha z ozdobnymi srebrnymi listwami" },
+  { src: "/realizacje/20250317_134347.jpg", alt: "Grafitowe drzwi wejściowe do mieszkania z pionowymi srebrnymi listwami" },
+  { src: "/realizacje/20250317_151844.jpg", alt: "Drzwi wejściowe w okleinie ciemnego drewna zamontowane na klatce schodowej" },
+  { src: "/realizacje/20250829_154230.jpg", alt: "Drzwi do mieszkania w okleinie jasnego dębu z frezowanym wzorem w pionowe pasy" },
+  { src: "/realizacje/20251205_111436.jpg", alt: "Drzwi wewnętrzne pokojowe w kolorze jasnego dębu z przeszkleniami w przedpokoju" },
+  { src: "/realizacje/IMG_20251016_183448.jpg", alt: "Drzwi zewnętrzne do domu w kolorze złotego dębu z wąskim pionowym przeszkleniem" },
+  { src: "/realizacje/IMG_20251016_183511.jpg", alt: "Płycinowe drzwi zewnętrzne w kolorze orzecha w drewnianym domu" },
 ];
 
 export default function Gallery() {
@@ -30,14 +31,14 @@ export default function Gallery() {
         </div>
 
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
-          {images.map((src, index) => (
+          {images.map(({ src, alt }, index) => (
             <div
               key={index}
               className="break-inside-avoid relative rounded-2xl overflow-hidden group border border-border/50 bg-muted/20"
             >
               <Image
                 src={src}
-                alt={`Realizacja montażu ${index + 1}`}
+                alt={alt}
                 width={800}
                 height={600}
                 className="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"

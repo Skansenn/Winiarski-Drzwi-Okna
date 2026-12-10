@@ -18,7 +18,7 @@ const firma = {
   image: `${SITE_URL}/og.jpg`,
   telephone: FIRMA.telefon,
   email: FIRMA.email,
-  sameAs: [FIRMA.facebook],
+  sameAs: [FIRMA.facebook, FIRMA.opinieGoogle],
   founder: { "@type": "Person", name: FIRMA.wlasciciel },
   address: {
     "@type": "PostalAddress",
