@@ -5,6 +5,21 @@ import { OPINIE } from '@/lib/opinie';
 
 // Opinie z wizytówki Google wpisane w HTML (dla robotów AI bez JavaScriptu) – lista w lib/opinie.ts
 
+// Trustindex dokleja do <head> własne dane strukturalne typu „Product” z oceną firmy
+// (po angielsku, 41 opinii zamiast 61 z Google). Ocen własnej firmy w danych strukturalnych
+// Google nie dopuszcza, więc je usuwamy – sam widżet z opiniami działa dalej.
+let blokadaSnippetu: MutationObserver | null = null;
+function zablokujSnippetTrustindex() {
+  const usun = () =>
+    document.head
+      .querySelectorAll('script[type="application/ld+json"][data-trustindex]')
+      .forEach((s) => s.remove());
+  usun();
+  if (blokadaSnippetu) return;
+  blokadaSnippetu = new MutationObserver(usun);
+  blokadaSnippetu.observe(document.head, { childList: true });
+}
+
 export default function Testimonials() {
   const containerRef = useRef<HTMLDivElement>(null);
   const [widgetGotowy, setWidgetGotowy] = useState(false);
@@ -12,6 +27,8 @@ export default function Testimonials() {
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
+
+    zablokujSnippetTrustindex();
 
     // Only inject if the script hasn't been added yet
     if (!container.querySelector('script')) {
