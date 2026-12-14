@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { MapPin, Phone, Mail } from 'lucide-react';
+import { USLUGI } from '@/lib/site';
 
 export default function Footer() {
   return (
@@ -9,9 +10,9 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start">
           <div className="mb-10 md:mb-0">
             <Link href="/" className="flex items-center gap-3 mb-6">
-              <Image src="/logo.png" alt="Winiarski Okna Drzwi Logo" width={250} height={80} className="h-20 w-auto object-contain" />
+              <Image src="/logo.png" alt="Winiarski Drzwi Okna – logo" width={250} height={80} className="h-20 w-auto object-contain" />
             </Link>
-            <p className="max-w-sm text-sm leading-relaxed text-slate-500 mb-6">
+            <p className="max-w-sm text-sm leading-relaxed text-slate-400 mb-6">
               Szybki i szczelny montaż stolarki. Dbamy o to, by w Twoim domu było ciepło i cicho. Gwarantujemy brak opóźnień i najwyższą jakość prac instalacyjnych.
             </p>
             <div className="flex items-start gap-2 text-slate-400 text-sm">
@@ -19,13 +20,25 @@ export default function Footer() {
               <span>Działamy w Radomiu oraz w promieniu do 100 km <br/>(województwo mazowieckie, świętokrzyskie, łódzkie i lubelskie).</span>
             </div>
           </div>
+          <nav aria-label="Usługi" className="mb-10 md:mb-0">
+            <p className="text-white font-heading font-semibold mb-4">Usługi</p>
+            <ul className="space-y-2.5 text-sm">
+              {USLUGI.map((u) => (
+                <li key={u.sciezka}>
+                  <Link href={u.sciezka} className="hover:text-white transition-colors">
+                    {u.nazwa}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <div className="flex flex-col space-y-3 md:items-end md:text-right">
              <p className="text-white font-heading font-semibold mb-2">Szybki kontakt</p>
              
              <div className="flex items-center gap-3 mb-2 justify-start md:justify-end">
                 <div className="text-left md:text-right">
                   <p className="text-sm text-slate-300 font-medium">Andrzej Winiarski</p>
-                  <p className="text-xs text-slate-500">chętnie odpowiem na pytania</p>
+                  <p className="text-xs text-slate-400">chętnie odpowiem na pytania</p>
                 </div>
                 <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0 order-first md:order-last shadow-[0_0_15px_rgba(220,38,38,0.2)]">
                   <Image src="/glowa.jpg" alt="Andrzej Winiarski" fill sizes="56px" className="object-cover object-top" />
@@ -51,9 +64,10 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t border-[#222] flex flex-col md:flex-row justify-between items-center text-xs">
-           <p className="text-slate-600">© {new Date().getFullYear()} Winiarski Okna i Drzwi. Wszelkie prawa zastrzeżone.</p>
+           <p className="text-slate-400">© {new Date().getFullYear()} Winiarski Drzwi Okna. Wszelkie prawa zastrzeżone.</p>
            <div className="flex space-x-6 mt-4 md:mt-0">
-             <Link href="/polityka-prywatnosci" className="text-slate-600 hover:text-white transition-colors">Polityka prywatności</Link>           </div>
+             <Link href="/polityka-prywatnosci" className="text-slate-400 hover:text-white transition-colors">Polityka prywatności</Link>
+           </div>
         </div>
       </div>
     </footer>

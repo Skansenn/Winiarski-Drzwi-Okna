@@ -34,8 +34,8 @@ export default function Hero() {
               <div className="w-8 h-px bg-primary"></div>
               <span className="text-primary font-bold tracking-widest text-sm uppercase">Ekipa montażowa z Radomia (działamy do 100 km)</span>
             </div>
-            <h1 className="font-heading font-bold text-5xl md:text-6xl lg:text-7xl text-white leading-[1.1] mb-6 tracking-tight">
-              Szybki i szczelny montaż okien oraz drzwi. <br/> 
+            <h1 className="font-heading font-bold text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.1] mb-6 tracking-tight">
+              Szybki i szczelny montaż okien oraz drzwi w Radomiu i okolicach. <br/> 
               <span className="text-primary">Bez opóźnień i poprawek.</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-300 font-light leading-relaxed max-w-xl mb-10">

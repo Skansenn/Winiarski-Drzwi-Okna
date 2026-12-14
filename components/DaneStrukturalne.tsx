@@ -1,4 +1,4 @@
-import { SITE_URL, FIRMA } from "@/lib/site";
+import { SITE_URL, FIRMA, MIEJSCOWOSCI } from "@/lib/site";
 import { faqs } from "@/components/sections/FAQ";
 
 /*
@@ -16,9 +16,13 @@ const firma = {
   url: `${SITE_URL}/`,
   description: FIRMA.opis,
   image: `${SITE_URL}/og.jpg`,
+  logo: `${SITE_URL}/icon.png`,
   telephone: FIRMA.telefon,
   email: FIRMA.email,
-  sameAs: [FIRMA.facebook, FIRMA.opinieGoogle],
+  foundingDate: FIRMA.rokZalozenia,
+  // Wizytówka Google (stały adres CID), jej identyfikator w Knowledge Graph, Facebook i Fixly
+  hasMap: FIRMA.mapaGoogle,
+  sameAs: [FIRMA.mapaGoogle, "https://www.google.com/search?kgmid=/g/11ywdbl5x4", FIRMA.facebook, FIRMA.fixly],
   founder: { "@type": "Person", name: FIRMA.wlasciciel },
   address: {
     "@type": "PostalAddress",
@@ -26,29 +30,53 @@ const firma = {
     addressRegion: "mazowieckie",
     addressCountry: "PL",
   },
+  // Pinezka z wizytówki Google (magazyn w Guzowie pod Radomiem) i godziny jak w wizytówce
+  geo: { "@type": "GeoCoordinates", ...FIRMA.wspolrzedne },
+  openingHoursSpecification: FIRMA.godziny.map((g) => ({
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: g.dni,
+    opens: g.od,
+    closes: g.do,
+  })),
   areaServed: [
     {
       "@type": "GeoCircle",
       geoMidpoint: { "@type": "GeoCoordinates", latitude: 51.4027, longitude: 21.1471 },
       geoRadius: 100000,
     },
-    { "@type": "City", name: "Radom" },
+    ...MIEJSCOWOSCI.slice(0, 12).map((m) => ({ "@type": "City", name: m })),
     { "@type": "State", name: "mazowieckie" },
     { "@type": "State", name: "świętokrzyskie" },
     { "@type": "State", name: "łódzkie" },
     { "@type": "State", name: "lubelskie" },
   ],
-  knowsAbout: ["montaż okien", "montaż drzwi", "ciepły montaż", "wymiana drzwi wejściowych", "stolarka otworowa"],
+  knowsAbout: [
+    "montaż drzwi",
+    "wymiana drzwi wejściowych",
+    "drzwi do mieszkania w bloku",
+    "drzwi zewnętrzne",
+    "drzwi wewnętrzne",
+    "montaż okien",
+    "ciepły montaż",
+    "regulacja okien i drzwi",
+    "stolarka otworowa",
+  ],
   makesOffer: [
     {
       "@type": "Offer",
       name: "Drzwi wejściowe z montażem",
       price: "2200",
       priceCurrency: "PLN",
+      description: "Wybrane modele drzwi wejściowych z kompletem (skrzydło, ościeżnica, klamki, zamki), demontażem starych drzwi i montażem.",
+      url: `${SITE_URL}/montaz-drzwi-radom`,
       itemOffered: { "@type": "Service", name: "Drzwi wejściowe z pełnym montażem" },
     },
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Montaż okien" } },
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ciepły montaż okien i drzwi" } },
+    { "@type": "Offer", url: `${SITE_URL}/montaz-drzwi-radom`, itemOffered: { "@type": "Service", name: "Montaż i wymiana drzwi" } },
+    { "@type": "Offer", url: `${SITE_URL}/drzwi-do-mieszkania`, itemOffered: { "@type": "Service", name: "Wymiana drzwi do mieszkania w bloku" } },
+    { "@type": "Offer", url: `${SITE_URL}/drzwi-zewnetrzne`, itemOffered: { "@type": "Service", name: "Montaż drzwi zewnętrznych" } },
+    { "@type": "Offer", url: `${SITE_URL}/drzwi-wewnetrzne`, itemOffered: { "@type": "Service", name: "Montaż drzwi wewnętrznych" } },
+    { "@type": "Offer", url: `${SITE_URL}/montaz-okien-radom`, itemOffered: { "@type": "Service", name: "Montaż okien" } },
+    { "@type": "Offer", url: `${SITE_URL}/regulacja-okien-i-drzwi`, itemOffered: { "@type": "Service", name: "Regulacja i serwis okien i drzwi" } },
     { "@type": "Offer", price: "0", priceCurrency: "PLN", itemOffered: { "@type": "Service", name: "Pomiar i wycena" } },
   ],
 };

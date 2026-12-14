@@ -15,18 +15,21 @@ export default function Navbar() {
           <div className="flex justify-between items-center h-20">
             <div className="flex-shrink-0">
               <Link href="/" className="flex items-center gap-3 group">
-                <Image src="/logo.png" alt="Winiarski Okna Drzwi Logo" width={200} height={64} loading="eager" className="h-16 w-auto object-contain" />
+                <Image src="/logo.png" alt="Winiarski Drzwi Okna – logo" width={200} height={64} loading="eager" className="h-16 w-auto object-contain" />
               </Link>
             </div>
-            <nav className="hidden md:flex space-x-8">
-              <Link href="/#oferta" className="text-slate-300 hover:text-white transition-colors font-medium">
-                Oferta i Usługi
+            <nav className="hidden md:flex items-center space-x-6 lg:space-x-8" aria-label="Menu główne">
+              <Link href="/montaz-drzwi-radom" className="text-slate-300 hover:text-white transition-colors font-medium">
+                Montaż drzwi
               </Link>
-              <Link href="/#promocja" className="text-primary hover:text-primary-hover transition-colors font-semibold flex items-center gap-2">
+              <Link href="/montaz-okien-radom" className="text-slate-300 hover:text-white transition-colors font-medium">
+                Montaż okien
+              </Link>
+              <Link href="/#promocja" className="text-red-400 hover:text-red-300 transition-colors font-semibold flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
                 Promocja!
               </Link>
-              <Link href="/#faq" className="text-slate-300 hover:text-white transition-colors font-medium">
+              <Link href="/#faq" className="hidden lg:inline text-slate-300 hover:text-white transition-colors font-medium">
                 FAQ
               </Link>
             </nav>

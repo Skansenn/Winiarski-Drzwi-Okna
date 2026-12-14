@@ -14,7 +14,7 @@ export default function Contact() {
           Czas na ciepły i cichy dom <span className="text-primary block mt-2">bez nerwów o terminy</span>
         </h2>
         <p className="text-xl text-slate-300 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-          Nie musisz niczego zgadywać ani mierzyć na własną rękę. Zrób pierwszy krok i umów się na darmowy pomiar. Przyjedziemy na miejsce, sprawdzimy otwory montażowe i podamy Ci ostateczną, uczciwą cenę – całkowicie bez zobowiązań. Jeśli wybierzesz drzwi w promocji za 2200 zł lub inny model z naszego magazynu w Radomiu, montaż możemy zrobić nawet następnego dnia.
+          Nie musisz niczego zgadywać ani mierzyć na własną rękę. Zrób pierwszy krok i umów się na darmowy pomiar. Przyjedziemy na miejsce, sprawdzimy otwory montażowe i podamy Ci ostateczną, uczciwą cenę – całkowicie bez zobowiązań. Jeśli wybierzesz drzwi w promocji za 2200 zł lub inny model z naszego magazynu pod Radomiem, montaż możemy zrobić nawet następnego dnia.
         </p>
 
         <div className="flex flex-col items-center justify-center mb-10">

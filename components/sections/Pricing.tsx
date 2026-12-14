@@ -23,7 +23,7 @@ export default function Pricing() {
               </h2>
               
               <p className="text-slate-300 text-lg mb-8 leading-relaxed font-light">
-                Szukasz sprawdzonych drzwi wejściowych, ale przerażają Cię odległe terminy w salonach? Mamy dla Ciebie gotowe rozwiązanie. Wybraliśmy solidne, najchętniej kupowane modele drzwi i sprowadziliśmy je do naszego magazynu w Radomiu. Nie czekasz tygodniami – możemy u Ciebie być nawet następnego dnia.
+                Szukasz sprawdzonych drzwi wejściowych, ale przerażają Cię odległe terminy w salonach? Mamy dla Ciebie gotowe rozwiązanie. Wybraliśmy solidne, najchętniej kupowane modele drzwi i sprowadziliśmy je do naszego magazynu w Guzowie pod Radomiem. Nie czekasz tygodniami – możemy u Ciebie być nawet następnego dnia.
               </p>
               
               <ul className="space-y-4 mb-10">
@@ -62,6 +62,12 @@ export default function Pricing() {
                 className="bg-primary hover:bg-primary-hover text-white font-semibold py-4 px-8 rounded-xl text-center transition-all shadow-[0_0_20px_rgba(220,38,38,0.3)] hover:shadow-[0_0_30px_rgba(220,38,38,0.5)] transform hover:-translate-y-1"
               >
                 Umów darmowy pomiar i zarezerwuj drzwi w promocji
+              </Link>
+              <Link
+                href="/montaz-drzwi-radom"
+                className="mt-5 text-center text-slate-300 underline underline-offset-4 hover:text-white transition-colors"
+              >
+                Jak wygląda montaż drzwi? Zobacz szczegóły
               </Link>
               
             </div>

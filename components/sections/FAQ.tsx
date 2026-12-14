@@ -7,7 +7,7 @@ export const faqs = [
     },
     {
       q: "Jak długo czeka się na montaż?",
-      a: "Większość firm zamawia towar dopiero po podpisaniu umowy, co oznacza tygodnie czekania. My działamy inaczej. Posiadamy własny magazyn w Radomiu, w którym najpopularniejsze modele drzwi (w tym te z promocji za 2200 zł) mamy dostępne od ręki. Dzięki temu montaż możemy zrealizować ekspresowo, nawet z dnia na dzień."
+      a: "Większość firm zamawia towar dopiero po podpisaniu umowy, co oznacza tygodnie czekania. My działamy inaczej. Posiadamy własny magazyn w Guzowie pod Radomiem, w którym najpopularniejsze modele drzwi (w tym te z promocji za 2200 zł) mamy dostępne od ręki. Dzięki temu montaż możemy zrealizować ekspresowo, nawet z dnia na dzień."
     },
     {
       q: "Czy pomiar i wycena są płatne?",
@@ -20,6 +20,14 @@ export const faqs = [
     {
       q: "Czym różni się ciepły montaż od zwykłego?",
       a: "Zwykły montaż opiera się głównie na piance montażowej. Ciepły montaż (warstwowy) polega na dodatkowym zabezpieczeniu tej pianki specjalnymi foliami i taśmami od wewnątrz i zewnątrz. Dzięki temu piana nie niszczeje pod wpływem wilgoci i słońca, nie powstają mostki termiczne, a Ty masz pewność, że wokół okien czy drzwi nigdy nie pojawi się grzyb i nie będzie uciekać ciepło."
+    },
+    {
+      q: "Czy dostanę gwarancję?",
+      a: "Tak. Po montażu wspólnie sprawdzamy, jak działają zamki i skrzydła, a Ty dostajesz pisemną gwarancję. Nie znikamy też po robocie – jeśli po czasie skrzydło opadnie albo okna trzeba będzie wyregulować przed zimą, przyjedziemy i ustawimy wszystko na miejscu."
+    },
+    {
+      q: "Czy mogę obejrzeć drzwi przed zakupem?",
+      a: "Tak. Zapraszamy do naszego magazynu w Guzowie pod Radomiem – zadzwoń wcześniej pod numer 604 257 107, a pokażemy modele na miejscu i doradzimy przy wyborze."
     }
 ];
 

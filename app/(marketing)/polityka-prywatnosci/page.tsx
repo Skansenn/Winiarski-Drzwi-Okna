@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import { FIRMA } from "@/lib/site";
+import { metadataStrony } from "@/lib/seo";
 
 const AKTUALIZACJA = "7 grudnia 2026";
 
-export const metadata: Metadata = {
-  title: "Polityka prywatności | Winiarski Drzwi Okna",
-  description:
-    "Jak Winiarski Drzwi Okna przetwarza dane osobowe i korzysta z plików cookie (Google Analytics, Google Ads, Meta Pixel).",
-  alternates: { canonical: "/polityka-prywatnosci" },
-  openGraph: { url: "/polityka-prywatnosci" },
-};
+export const metadata: Metadata = metadataStrony({
+  tytul: "Polityka prywatności | Winiarski Drzwi Okna",
+  opis: "Jak Winiarski Drzwi Okna przetwarza dane osobowe i korzysta z plików cookie (Google Analytics, Google Ads, Meta Pixel).",
+  sciezka: "/polityka-prywatnosci",
+});
 
 function Sekcja({ tytul, children }: { tytul: string; children: React.ReactNode }) {
   return (
